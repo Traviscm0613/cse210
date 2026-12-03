@@ -1,0 +1,41 @@
+Study these - Look at slides 29 - 33 on the class slideshow.
+15 True/False questions
+12 Multiple choice questions​
+7 Code or code comprehension questions
+
+UML Diagram 
+    what do the rows mean
+    Access modifier symbols:(+,-,#)
+    Abstract-Italicized
+    - = Private
+    + = Public
+    # = Protected
+
+
+C# basics​
+    Strongly typed (except dynamic)​
+    Syntax – ;, (), [], {}, etc​
+    Keywords – class, public, private, override, virtual, new, ref, out, ​
+    Classes:​
+        Attributes/Member Variables​    
+        Constructors – default and non-default​
+        Methods​
+    Access Modifiers (- private, + public, # protected)​
+    Value types and reference types​
+    Loops: for, foreach, while, do-while​
+    Input and output​
+    Reading and writing code​
+
+OOP basics​
+    Abstraction​
+        Simplification of complex system​
+    Encapsulation​ -*** Most Important
+        Private, Protected, Public​
+        Constructors​
+        Getters/Setters​
+    Inheritance​
+        What derived classes have access to?​
+    Polymorphism – Method overloading​
+        Virtual Methods​
+        Abstract Methods​
+    Inheritance (Is-A) and composition (Has-A)​
